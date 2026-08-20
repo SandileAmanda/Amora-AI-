@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graduate CareerAI — Career Readiness Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">🎓</div>
+        <div>
+          <h2>CareerAI</h2>
+          <span>Graduate Launchpad 🚀</span>
+        </div>
+      </div>
+
+      <div class="nav-section-title">CAREER TOOLS</div>
+      <nav class="nav-list">
+        <button class="nav-btn active" onclick="navigate('dashboard')">
+          <span class="icon">📊</span> Dashboard
+        </button>
+        <button class="nav-btn" onclick="navigate('resume')">
+          <span class="icon">📄</span> Resume Bullet Polisher
+        </button>
+        <button class="nav-btn" onclick="navigate('coverletter')">
+          <span class="icon">✉️</span> Cover Letter Drafter
+        </button>
+        <button class="nav-btn" onclick="navigate('interview')">
+          <span class="icon">🎯</span> Interview Prep & STAR Coach
+        </button>
+        <button class="nav-btn" onclick="navigate('skills')">
+          <span class="icon">📈</span> Skill Gap Analyzer
+        </button>
+        <button class="nav-btn" onclick="navigate('chat')">
+          <span class="icon">💬</span> AI Career Advisor
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="profile-chip">
+          <span class="avatar">🌟</span>
+          <div>
+            <strong>CareerAI Mentor</strong>
+            <small>Career Readiness Active</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-body">
+      <!-- Responsible AI Disclaimer Banner -->
+      <div class="disclaimer-banner">
+        <span class="info-icon">⚠️</span>
+        <span><strong>Responsible AI Notice:</strong> Always review and personalize AI recommendations to reflect your authentic qualifications and experiences.</span>
+      </div>
+
+      <!-- VIEW: DASHBOARD -->
+      <section id="view-dashboard" class="tool-view active">
+        <div class="hero-banner">
+          <div class="hero-tag">🚀 Launch Your Professional Journey</div>
+          <h1>AI-Powered Career Readiness Assistant 🎓</h1>
+          <p>Optimize your resume bullets, generate targeted cover letters, simulate behavioral interview questions, and identify high-impact skill gaps.</p>
+          <div class="hero-cta-group">
+            <button class="btn btn-primary" onclick="navigate('resume')">Polish Resume 📄</button>
+            <button class="btn btn-secondary" onclick="navigate('interview')">Practice Interview 🎯</button>
+          </div>
+        </div>
+
+        <!-- Metrics Row -->
+        <div class="metrics-row">
+          <div class="metric-card">
+            <div class="metric-icon purple">🎯</div>
+            <div class="metric-info">
+              <h3>3×</h3>
+              <p>Higher Interview Callback Rate</p>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon pink">⚡</div>
+            <div class="metric-info">
+              <h3>STAR</h3>
+              <p>Framework-Aligned Responses</p>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon blue">🛡️</div>
+            <div class="metric-info">
+              <h3>100%</h3>
+              <p>ATS-Optimized Output</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Career Modules Grid -->
+        <div class="productivity-section">
+          <h2>Career Readiness Modules</h2>
+          <p class="subtitle">Select a targeted module to prepare for your next career move.</p>
+
+          <div class="card-grid">
+            <div class="app-card" onclick="navigate('resume')">
+              <div class="card-badge pink">📄</div>
+              <h3>Resume Bullet Polisher</h3>
+              <p>Turn casual task descriptions into quantified, high-impact XYZ-style resume achievements.</p>
+              <span class="card-action">Open tool →</span>
+            </div>
+
+            <div class="app-card" onclick="navigate('coverletter')">
+              <div class="card-badge purple">✉️</div>
+              <h3>Tailored Cover Letter Drafter</h3>
+              <p>Generate role-specific cover letters aligned with company values and job descriptions.</p>
+              <span class="card-action">Open tool →</span>
+            </div>
+
+            <div class="app-card" onclick="navigate('interview')">
+              <div class="card-badge rose">🎯</div>
+              <h3>Interview & STAR Coach</h3>
+              <p>Generate industry-specific behavioral questions and structured STAR response templates.</p>
+              <span class="card-action">Open tool →</span>
+            </div>
+
+            <div class="app-card" onclick="navigate('skills')">
+              <div class="card-badge yellow">📈</div>
+              <h3>Skill Gap Analyzer</h3>
+              <p>Compare your current academic qualifications against industry demand to prioritize short courses.</p>
+              <span class="card-action">Open tool →</span>
+            </div>
+
+            <div class="app-card" onclick="navigate('chat')">
+              <div class="card-badge blue">💬</div>
+              <h3>Interactive Career Advisor</h3>
+              <p>Receive real-time career guidance, salary negotiation phrasing, and professional etiquette tips.</p>
+              <span class="card-action">Open tool →</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: RESUME POLISHER -->
+      <section id="view-resume" class="tool-view">
+        <div class="form-container">
+          <h2>📄 Resume Bullet Polisher (Action + Metric + Result)</h2>
+          <p class="tool-desc">Transform standard job/internship tasks into quantified achievements.</p>
+
+          <div class="input-group">
+            <label>Target Job Title</label>
+            <input type="text" id="targetRole" placeholder="e.g., Junior Site Supervisor / IT Support Specialist" />
+          </div>
+
+          <div class="input-group">
+            <label>Draft Bullet Point or Task Description</label>
+            <textarea id="rawBullet" rows="4" placeholder="e.g., I helped manage site safety checks and updated weekly logs."></textarea>
+          </div>
+
+          <button class="btn btn-primary" onclick="generateResumeBullets()">Optimize Resume Bullets ✨</button>
+        </div>
+      </section>
+
+      <!-- VIEW: COVER LETTER -->
+      <section id="view-coverletter" class="tool-view">
+        <div class="form-container">
+          <h2>✉️ Tailored Cover Letter Drafter</h2>
+          <p class="tool-desc">Create a customized, professional cover letter matching your target role.</p>
+
+          <div class="input-group-row">
+            <div class="input-group">
+              <label>Target Company</label>
+              <input type="text" id="targetCompany" placeholder="e.g., BuildCorp Engineering / TechSolutions" />
+            </div>
+            <div class="input-group">
+              <label>Target Role</label>
+              <input type="text" id="letterRole" placeholder="e.g., Assistant Construction Project Manager" />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Key Skills / Background Highlights</label>
+            <textarea id="candidateHighlights" rows="4" placeholder="e.g., Construction Management Certificate, HSE compliance coursework, site documentation experience..."></textarea>
+          </div>
+
+          <button class="btn btn-primary" onclick="generateCoverLetter()">Generate Cover Letter ✨</button>
+        </div>
+      </section>
+
+      <!-- VIEW: INTERVIEW COACH -->
+      <section id="view-interview" class="tool-view">
+        <div class="form-container">
+          <h2>🎯 Interview Preparation & STAR Coach</h2>
+          <p class="tool-desc">Prepare structured behavioral responses using the Situation-Task-Action-Result format.</p>
+
+          <div class="input-group">
+            <label>Industry or Target Position</label>
+            <input type="text" id="interviewIndustry" placeholder="e.g., Civil Construction / Corporate IT" />
+          </div>
+
+          <div class="input-group">
+            <label>Question Type / Scenario</label>
+            <select id="interviewType">
+              <option value="Conflict Resolution & Teamwork">Conflict Resolution & Teamwork</option>
+              <option value="Handling Tight Deadlines & Pressure">Handling Tight Deadlines & Pressure</option>
+              <option value="Problem Solving & Safety Compliance">Problem Solving & Safety Compliance</option>
+              <option value="Leadership & Initiative">Leadership & Initiative</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary" onclick="generateInterviewPrep()">Generate STAR Interview Guide ✨</button>
+        </div>
+      </section>
+
+      <!-- VIEW: SKILL GAP ANALYZER -->
+      <section id="view-skills" class="tool-view">
+        <div class="form-container">
+          <h2>📈 Skill Gap Analyzer & Learning Roadmap</h2>
+          <p class="tool-desc">Identify complementary credentials and technical capabilities to boost employability.</p>
+
+          <div class="input-group">
+            <label>Your Current Qualification / Background</label>
+            <input type="text" id="currentQual" placeholder="e.g., Construction Management Diploma / IT Support Certificate" />
+          </div>
+
+          <div class="input-group">
+            <label>Aspirational Career Goal</label>
+            <input type="text" id="careerGoal" placeholder="e.g., Project Manager / Digital Transformation Specialist" />
+          </div>
+
+          <button class="btn btn-primary" onclick="generateSkillRoadmap()">Analyze Skill Gap ✨</button>
+        </div>
+      </section>
+
+      <!-- VIEW: CHAT -->
+      <section id="view-chat" class="tool-view">
+        <div class="form-container">
+          <h2>💬 AI Career Advisor Chatbot</h2>
+          <p class="tool-desc">Ask ad-hoc career questions or practice interview roleplays.</p>
+
+          <div id="chatFeed" class="chat-viewport"></div>
+
+          <div class="chat-bar">
+            <input type="text" id="chatInput" placeholder="Ask for career advice..." onkeydown="checkChatEnter(event)" />
+            <button class="btn btn-secondary" onclick="startVoiceInput()" title="Voice Input">🎤</button>
+            <button class="btn btn-primary" onclick="handleChatSubmit()">Send 🚀</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- REUSABLE EDITABLE OUTPUT SECTION -->
+      <div id="outputWrapper" class="output-box" style="display: none;">
+        <div class="output-topbar">
+          <span class="output-title">✨ Generated Career Asset (Fully Editable)</span>
+          <div class="output-btns">
+            <button class="btn-sm" onclick="copyOutputText()">📋 Copy</button>
+            <button class="btn-sm close" onclick="closeOutput()">✕</button>
+          </div>
+        </div>
+        <textarea id="editableOutput" class="editable-area" rows="12"></textarea>
+        <div class="output-footer-note">
+          💡 Tip: Click inside the box to edit and tailor directly before sending or submitting.
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
