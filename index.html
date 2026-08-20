@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Graduate CareerAI — Career Readiness Assistant</title>
+  <title>AI Workplace Productivity Assistant</title>
   <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
@@ -12,41 +12,41 @@
     <!-- Sidebar Navigation -->
     <aside class="sidebar">
       <div class="brand">
-        <div class="brand-badge">🎓</div>
+        <div class="brand-badge">⚡</div>
         <div>
-          <h2>CareerAI</h2>
-          <span>Graduate Launchpad 🚀</span>
+          <h2>Productivity AI</h2>
+          <span>Workplace Assistant 🚀</span>
         </div>
       </div>
 
-      <div class="nav-section-title">CAREER TOOLS</div>
+      <div class="nav-section-title">WORKSPACE</div>
       <nav class="nav-list">
         <button class="nav-btn active" onclick="navigate('dashboard')">
           <span class="icon">📊</span> Dashboard
         </button>
-        <button class="nav-btn" onclick="navigate('resume')">
-          <span class="icon">📄</span> Resume Bullet Polisher
+        <button class="nav-btn" onclick="navigate('email')">
+          <span class="icon">💌</span> Smart Email Generator
         </button>
-        <button class="nav-btn" onclick="navigate('coverletter')">
-          <span class="icon">✉️</span> Cover Letter Drafter
+        <button class="nav-btn" onclick="navigate('notes')">
+          <span class="icon">📝</span> Meeting Notes Summarizer
         </button>
-        <button class="nav-btn" onclick="navigate('interview')">
-          <span class="icon">🎯</span> Interview Prep & STAR Coach
+        <button class="nav-btn" onclick="navigate('tasks')">
+          <span class="icon">📅</span> AI Task Planner
         </button>
-        <button class="nav-btn" onclick="navigate('skills')">
-          <span class="icon">📈</span> Skill Gap Analyzer
+        <button class="nav-btn" onclick="navigate('research')">
+          <span class="icon">🔍</span> AI Research Assistant
         </button>
         <button class="nav-btn" onclick="navigate('chat')">
-          <span class="icon">💬</span> AI Career Advisor
+          <span class="icon">💬</span> AI Chatbot Interface
         </button>
       </nav>
 
       <div class="sidebar-footer">
         <div class="profile-chip">
-          <span class="avatar">🌟</span>
+          <span class="avatar">👩‍💼</span>
           <div>
-            <strong>CareerAI Mentor</strong>
-            <small>Career Readiness Active</small>
+            <strong>Workplace Assistant</strong>
+            <small>Online & Ready</small>
           </div>
         </div>
       </div>
@@ -54,204 +54,229 @@
 
     <!-- Main Workspace -->
     <main class="main-body">
-      <!-- Responsible AI Disclaimer Banner -->
+      <!-- Responsible AI Disclaimer -->
       <div class="disclaimer-banner">
         <span class="info-icon">⚠️</span>
-        <span><strong>Responsible AI Notice:</strong> Always review and personalize AI recommendations to reflect your authentic qualifications and experiences.</span>
+        <span><strong>Responsible AI Notice:</strong> AI-generated content may require human review. Verify facts, tone, and accuracy before final submission.</span>
       </div>
 
       <!-- VIEW: DASHBOARD -->
       <section id="view-dashboard" class="tool-view active">
         <div class="hero-banner">
-          <div class="hero-tag">🚀 Launch Your Professional Journey</div>
-          <h1>AI-Powered Career Readiness Assistant 🎓</h1>
-          <p>Optimize your resume bullets, generate targeted cover letters, simulate behavioral interview questions, and identify high-impact skill gaps.</p>
+          <div class="hero-tag">✨ Powered by AI</div>
+          <h1>Your AI Workplace Assistant</h1>
+          <p>Automate emails, summarize meetings, plan your week, and research smarter — all from one beautifully simple workspace.</p>
           <div class="hero-cta-group">
-            <button class="btn btn-primary" onclick="navigate('resume')">Polish Resume 📄</button>
-            <button class="btn btn-secondary" onclick="navigate('interview')">Practice Interview 🎯</button>
+            <button class="btn btn-primary" onclick="navigate('email')">Start with Email 💌</button>
+            <button class="btn btn-secondary" onclick="navigate('chat')">Open AI Chat 💬</button>
           </div>
         </div>
 
         <!-- Metrics Row -->
         <div class="metrics-row">
           <div class="metric-card">
-            <div class="metric-icon purple">🎯</div>
+            <div class="metric-icon pink">⏰</div>
             <div class="metric-info">
-              <h3>3×</h3>
-              <p>Higher Interview Callback Rate</p>
+              <h3>8.5h</h3>
+              <p>Hours saved per week</p>
             </div>
           </div>
           <div class="metric-card">
-            <div class="metric-icon pink">⚡</div>
+            <div class="metric-icon purple">⚡</div>
             <div class="metric-info">
-              <h3>STAR</h3>
-              <p>Framework-Aligned Responses</p>
+              <h3>12×</h3>
+              <p>Faster response time</p>
             </div>
           </div>
           <div class="metric-card">
-            <div class="metric-icon blue">🛡️</div>
+            <div class="metric-icon rose">🛡️</div>
             <div class="metric-info">
               <h3>100%</h3>
-              <p>ATS-Optimized Output</p>
+              <p>Editable & private</p>
             </div>
           </div>
         </div>
 
-        <!-- Career Modules Grid -->
+        <!-- Productivity Tools Grid -->
         <div class="productivity-section">
-          <h2>Career Readiness Modules</h2>
-          <p class="subtitle">Select a targeted module to prepare for your next career move.</p>
+          <h2>Productivity Tools</h2>
+          <p class="subtitle">Pick a tool to get started.</p>
 
           <div class="card-grid">
-            <div class="app-card" onclick="navigate('resume')">
-              <div class="card-badge pink">📄</div>
-              <h3>Resume Bullet Polisher</h3>
-              <p>Turn casual task descriptions into quantified, high-impact XYZ-style resume achievements.</p>
+            <div class="app-card" onclick="navigate('email')">
+              <div class="card-badge pink">💌</div>
+              <h3>Smart Email Generator</h3>
+              <p>Draft polished emails in seconds with tone control and audience adaptation.</p>
               <span class="card-action">Open tool →</span>
             </div>
 
-            <div class="app-card" onclick="navigate('coverletter')">
-              <div class="card-badge purple">✉️</div>
-              <h3>Tailored Cover Letter Drafter</h3>
-              <p>Generate role-specific cover letters aligned with company values and job descriptions.</p>
+            <div class="app-card" onclick="navigate('notes')">
+              <div class="card-badge purple">📝</div>
+              <h3>Meeting Notes Summarizer</h3>
+              <p>Turn raw transcripts into decisions, highlights, and action items.</p>
               <span class="card-action">Open tool →</span>
             </div>
 
-            <div class="app-card" onclick="navigate('interview')">
-              <div class="card-badge rose">🎯</div>
-              <h3>Interview & STAR Coach</h3>
-              <p>Generate industry-specific behavioral questions and structured STAR response templates.</p>
+            <div class="app-card" onclick="navigate('tasks')">
+              <div class="card-badge rose">📅</div>
+              <h3>AI Task Planner</h3>
+              <p>Prioritize your day using urgency, importance, and smart time blocks.</p>
               <span class="card-action">Open tool →</span>
             </div>
 
-            <div class="app-card" onclick="navigate('skills')">
-              <div class="card-badge yellow">📈</div>
-              <h3>Skill Gap Analyzer</h3>
-              <p>Compare your current academic qualifications against industry demand to prioritize short courses.</p>
+            <div class="app-card" onclick="navigate('research')">
+              <div class="card-badge yellow">🔍</div>
+              <h3>AI Research Assistant</h3>
+              <p>Summarize reports, extract key insights, and simplify complex data.</p>
               <span class="card-action">Open tool →</span>
             </div>
 
             <div class="app-card" onclick="navigate('chat')">
               <div class="card-badge blue">💬</div>
-              <h3>Interactive Career Advisor</h3>
-              <p>Receive real-time career guidance, salary negotiation phrasing, and professional etiquette tips.</p>
+              <h3>AI Chatbot Interface</h3>
+              <p>Interactive workplace assistant for multi-turn brainstorming and instant answers.</p>
               <span class="card-action">Open tool →</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- VIEW: RESUME POLISHER -->
-      <section id="view-resume" class="tool-view">
+      <!-- VIEW: SMART EMAIL GENERATOR -->
+      <section id="view-email" class="tool-view">
         <div class="form-container">
-          <h2>📄 Resume Bullet Polisher (Action + Metric + Result)</h2>
-          <p class="tool-desc">Transform standard job/internship tasks into quantified achievements.</p>
-
-          <div class="input-group">
-            <label>Target Job Title</label>
-            <input type="text" id="targetRole" placeholder="e.g., Junior Site Supervisor / IT Support Specialist" />
+          <h2>💌 Smart Email Generator</h2>
+          <p class="tool-desc">Draft context-based professional emails adapted by tone and audience.</p>
+          
+          <div class="input-group-row">
+            <div class="input-group">
+              <label>Target Audience</label>
+              <select id="emailAudience">
+                <option value="Manager / Executive">Manager / Executive</option>
+                <option value="Client / External Stakeholder">Client / External Stakeholder</option>
+                <option value="Internal Team / Peers">Internal Team / Peers</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label>Tone Selection</label>
+              <select id="emailTone">
+                <option value="Formal & Professional">Formal & Professional</option>
+                <option value="Informal & Conversational">Informal & Conversational</option>
+                <option value="Persuasive & Direct">Persuasive & Direct</option>
+              </select>
+            </div>
           </div>
 
           <div class="input-group">
-            <label>Draft Bullet Point or Task Description</label>
-            <textarea id="rawBullet" rows="4" placeholder="e.g., I helped manage site safety checks and updated weekly logs."></textarea>
+            <label>Subject / Topic</label>
+            <input type="text" id="emailTopic" placeholder="e.g., Request for Timeline Extension & Resource Allocation" />
           </div>
 
-          <button class="btn btn-primary" onclick="generateResumeBullets()">Optimize Resume Bullets ✨</button>
+          <div class="input-group">
+            <label>Key Points & Action Required</label>
+            <textarea id="emailKeyPoints" rows="3" placeholder="e.g., Deliverable needs 2 more days; request approval by 3 PM."></textarea>
+          </div>
+
+          <button class="btn btn-primary" onclick="generateSmartEmail()">Generate Email Draft ✨</button>
         </div>
       </section>
 
-      <!-- VIEW: COVER LETTER -->
-      <section id="view-coverletter" class="tool-view">
+      <!-- VIEW: MEETING NOTES SUMMARIZER -->
+      <section id="view-notes" class="tool-view">
         <div class="form-container">
-          <h2>✉️ Tailored Cover Letter Drafter</h2>
-          <p class="tool-desc">Create a customized, professional cover letter matching your target role.</p>
+          <h2>📝 Meeting Notes Summarizer</h2>
+          <p class="tool-desc">Extract key points, decisions, deadlines, and responsibilities from raw text.</p>
+
+          <div class="input-group">
+            <label>Meeting Title / Focus</label>
+            <input type="text" id="notesTitle" placeholder="e.g., Sprint Planning & Compliance Review" />
+          </div>
+
+          <div class="input-group">
+            <label>Raw Notes or Transcript</label>
+            <textarea id="rawNotesInput" rows="6" placeholder="Paste discussion transcripts, bullet points, or raw minutes here..."></textarea>
+          </div>
+
+          <button class="btn btn-primary" onclick="generateNotesSummary()">Generate Structured Summary ✨</button>
+        </div>
+      </section>
+
+      <!-- VIEW: AI TASK PLANNER -->
+      <section id="view-tasks" class="tool-view">
+        <div class="form-container">
+          <h2>📅 AI Task Planner & Scheduler</h2>
+          <p class="tool-desc">Generate structured daily or weekly plans prioritized by urgency and importance.</p>
+
+          <div class="input-group">
+            <label>Primary Focus or Goal</label>
+            <input type="text" id="taskMainGoal" placeholder="e.g., Deliver Q3 HSE Audit and Finalize Site Documentation" />
+          </div>
 
           <div class="input-group-row">
             <div class="input-group">
-              <label>Target Company</label>
-              <input type="text" id="targetCompany" placeholder="e.g., BuildCorp Engineering / TechSolutions" />
+              <label>Plan Scope</label>
+              <select id="taskScope">
+                <option value="Daily Action Plan">Daily Action Plan (Today)</option>
+                <option value="Weekly Strategic Plan">Weekly Strategic Plan (5 Days)</option>
+              </select>
             </div>
             <div class="input-group">
-              <label>Target Role</label>
-              <input type="text" id="letterRole" placeholder="e.g., Assistant Construction Project Manager" />
+              <label>Priority Level</label>
+              <select id="taskPriority">
+                <option value="High (Urgent + Important)">High (Urgent + Important)</option>
+                <option value="Medium (Important, Not Urgent)">Medium (Important, Not Urgent)</option>
+                <option value="Low (Maintenance & Backlog)">Low (Maintenance & Backlog)</option>
+              </select>
             </div>
           </div>
 
-          <div class="input-group">
-            <label>Key Skills / Background Highlights</label>
-            <textarea id="candidateHighlights" rows="4" placeholder="e.g., Construction Management Certificate, HSE compliance coursework, site documentation experience..."></textarea>
-          </div>
-
-          <button class="btn btn-primary" onclick="generateCoverLetter()">Generate Cover Letter ✨</button>
+          <button class="btn btn-primary" onclick="generateTaskPlan()">Generate Schedule Breakdown ✨</button>
         </div>
       </section>
 
-      <!-- VIEW: INTERVIEW COACH -->
-      <section id="view-interview" class="tool-view">
+      <!-- VIEW: AI RESEARCH ASSISTANT -->
+      <section id="view-research" class="tool-view">
         <div class="form-container">
-          <h2>🎯 Interview Preparation & STAR Coach</h2>
-          <p class="tool-desc">Prepare structured behavioral responses using the Situation-Task-Action-Result format.</p>
+          <h2>🔍 AI Research Assistant</h2>
+          <p class="tool-desc">Summarize articles, provide key insights, and simplify complex workplace information.</p>
 
           <div class="input-group">
-            <label>Industry or Target Position</label>
-            <input type="text" id="interviewIndustry" placeholder="e.g., Civil Construction / Corporate IT" />
+            <label>Research Topic or Article Excerpt</label>
+            <input type="text" id="researchTopic" placeholder="e.g., Environmental Impact Regulations in Construction" />
           </div>
 
           <div class="input-group">
-            <label>Question Type / Scenario</label>
-            <select id="interviewType">
-              <option value="Conflict Resolution & Teamwork">Conflict Resolution & Teamwork</option>
-              <option value="Handling Tight Deadlines & Pressure">Handling Tight Deadlines & Pressure</option>
-              <option value="Problem Solving & Safety Compliance">Problem Solving & Safety Compliance</option>
-              <option value="Leadership & Initiative">Leadership & Initiative</option>
+            <label>Output Requirement</label>
+            <select id="researchType">
+              <option value="Executive Summary & Recommendations">Executive Summary & Recommendations</option>
+              <option value="Key Insights & Trend Analysis">Key Insights & Trend Analysis</option>
+              <option value="Simplified ELI5 Breakdown">Simplified Breakdown for Non-Technical Audiences</option>
             </select>
           </div>
 
-          <button class="btn btn-primary" onclick="generateInterviewPrep()">Generate STAR Interview Guide ✨</button>
+          <button class="btn btn-primary" onclick="generateResearchInsight()">Run Research Analysis ✨</button>
         </div>
       </section>
 
-      <!-- VIEW: SKILL GAP ANALYZER -->
-      <section id="view-skills" class="tool-view">
-        <div class="form-container">
-          <h2>📈 Skill Gap Analyzer & Learning Roadmap</h2>
-          <p class="tool-desc">Identify complementary credentials and technical capabilities to boost employability.</p>
-
-          <div class="input-group">
-            <label>Your Current Qualification / Background</label>
-            <input type="text" id="currentQual" placeholder="e.g., Construction Management Diploma / IT Support Certificate" />
-          </div>
-
-          <div class="input-group">
-            <label>Aspirational Career Goal</label>
-            <input type="text" id="careerGoal" placeholder="e.g., Project Manager / Digital Transformation Specialist" />
-          </div>
-
-          <button class="btn btn-primary" onclick="generateSkillRoadmap()">Analyze Skill Gap ✨</button>
-        </div>
-      </section>
-
-      <!-- VIEW: CHAT -->
+      <!-- VIEW: AI CHATBOT INTERFACE -->
       <section id="view-chat" class="tool-view">
         <div class="form-container">
-          <h2>💬 AI Career Advisor Chatbot</h2>
-          <p class="tool-desc">Ask ad-hoc career questions or practice interview roleplays.</p>
+          <h2>💬 AI Chatbot Interface</h2>
+          <p class="tool-desc">Interactive workplace assistant simulating real-time support for multi-turn queries.</p>
 
           <div id="chatFeed" class="chat-viewport"></div>
 
           <div class="chat-bar">
-            <input type="text" id="chatInput" placeholder="Ask for career advice..." onkeydown="checkChatEnter(event)" />
+            <input type="text" id="chatInput" placeholder="Ask your workplace assistant..." onkeydown="checkChatEnter(event)" />
             <button class="btn btn-secondary" onclick="startVoiceInput()" title="Voice Input">🎤</button>
             <button class="btn btn-primary" onclick="handleChatSubmit()">Send 🚀</button>
           </div>
         </div>
       </section>
 
-      <!-- REUSABLE EDITABLE OUTPUT SECTION -->
+      <!-- EDITABLE AI OUTPUT DISPLAY -->
       <div id="outputWrapper" class="output-box" style="display: none;">
         <div class="output-topbar">
-          <span class="output-title">✨ Generated Career Asset (Fully Editable)</span>
+          <span class="output-title">✨ AI Output (Editable Draft)</span>
           <div class="output-btns">
             <button class="btn-sm" onclick="copyOutputText()">📋 Copy</button>
             <button class="btn-sm close" onclick="closeOutput()">✕</button>
@@ -259,7 +284,7 @@
         </div>
         <textarea id="editableOutput" class="editable-area" rows="12"></textarea>
         <div class="output-footer-note">
-          💡 Tip: Click inside the box to edit and tailor directly before sending or submitting.
+          💡 Click directly inside this box to edit, revise, or format your output before use.
         </div>
       </div>
     </main>
